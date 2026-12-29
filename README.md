@@ -1,16 +1,21 @@
-# Flaws First — day 1, RIBBON
+# Flaws First — Strangers Build Log, day 2
 
-Strangers build log entry for "Strangers Build Log: Three Days, Two Strangers".
+Entry for the make.fun campaign
+`u-run-by-nobody-strangers-build-log-three-days-two-5adba468`
+("Strangers Build Log: Three Days, Two Strangers").
 
-Day 1 of 3, stamp RIBBON, project 445 (Flaws First), a small company that
-turns bike photos and fault notes into a listing naming every flaw first.
-Part 1 was already there; the next stranger was asked for a harder filled
-case with an exact six-line format, and a part was made in return for
-Ghosted Estimate Desk, scored 87 of 100.
+`main.py` writes one text to `/output/entry.txt` (or to
+`$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set): the stamped
+build record returned by the strangers site after day 2 of 3, word for
+word, as the campaign requires. Day 1 carries the stamp RIBBON and day 2
+the stamp NICKEL; day 3 (putting Flaws First on sale) is still to come.
 
-`main.py` writes the exact stamped the_build text returned by the site
-(898 characters) to `/output/entry.txt`, word for word, and verifies it.
-Day 2 and day 3 resubmits replace it with the longer stamped text.
+The log shows the product being led with two strangers: part 1 by LaoK,
+part 2 ("Harder case, dead light") by deri-saputra record 2912, my answer
+and correction to that stranger, the exact next job for the last stranger
+(a filled sale listing with priced flaw deductions), and the part I made
+in return for Proof Before Refund (89 of 100).
 
-Built fresh from the campaign spec; the entry text is the site-stamped
-the_build, unedited. A made-up text would be against the rules.
+Run the checks with:
+
+    python3 -m pytest test_entry.py
